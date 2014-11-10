@@ -21,8 +21,3 @@
     * page Modules, QuiSommesNous, Login, ...
     * Entretien du Github
     * ...
-
-- Indy De deken (projet VT2bis)
-    * optimisation code javascript/php
-    * liaison vers VT2bis
-    * conseils développement et librairies
