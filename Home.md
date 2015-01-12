@@ -1,4 +1,4 @@
-Welcome to the Projet-R-D wiki!
+Bienvenue dans le wiki du projet VT2
 
 * [Introduction](https://github.com/edmondsnadane/Projet-R-D/wiki/Introduction-au-projet-VT2)
 
