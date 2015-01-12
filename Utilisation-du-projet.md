@@ -1,3 +1,5 @@
+Si vous souhaitez accéder au guide utilisateur, vous pouvez le télécharger depuis la page : [Guide Utilisateur](https://github.com/edmondsnadane/Projet-R-D/blob/master/Site/config/aide.pdf)
+
 I.	Page d’accueil
  
 La page d’accueil permet à l’utilisateur de se connecter à VTAgenda en tant qu’enseignant ou en tant qu’étudiant. Pour cela, il suffit de sélectionner le type de connexion puis de remplir le formulaire correspondant.
